@@ -544,8 +544,10 @@ function generateRssFeed(articles, imageSizes = []) {
 `;
 
   // Добавляем каждую статью
-  let currentPubDate = null;
-  
+  // ✅ Каждая статья получает свой слот: NOW + 3ч, далее +90 мин на каждую.
+  // Раньше слот считался от «сбитой» цепочки и пары статей получали одинаковое время.
+  const feedBaseTime = Date.now() + INITIAL_OFFSET_HOURS * 60 * 60 * 1000;
+
   for (let i = 0; i < articles.length; i++) {
     const article = articles[i];
     const {
@@ -557,14 +559,7 @@ function generateRssFeed(articles, imageSizes = []) {
       itemId
     } = article;
 
-    // ✅ ЗАДАЧА 5 v2.10: Calculate pubDate starting from NOW + 3 hours
-    const pubDate = generatePubDate(i, currentPubDate);
-    currentPubDate = new Date();
-    if (i === 0) {
-      currentPubDate.setHours(currentPubDate.getHours() + INITIAL_OFFSET_HOURS);
-    } else {
-      currentPubDate.setMinutes(currentPubDate.getMinutes() + (INTERVAL_MINUTES * i));
-    }
+    const pubDate = toRFC822(new Date(feedBaseTime + i * INTERVAL_MINUTES * 60 * 1000));
     
     const escapedTitle = escapeXml(title);
     
