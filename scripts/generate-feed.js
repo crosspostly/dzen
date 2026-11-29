@@ -593,8 +593,8 @@ function generateRssFeed(articles, imageSizes = []) {
       <category>index</category>
       <category>comment-all</category>
       
-      <!-- ✅ ИЗОБРАЖЕНИЯ: Оставляем RAW GITHUB (они там лежат физически) -->
-      <enclosure url="${imageUrl}" type="image/jpeg" length="${imageSize}"/>
+      <!-- ✅ ИЗОБРАЖЕНИЯ: если обложки нет — enclosure не ставим (иначе битый URL) -->
+      ${imageUrl ? `<enclosure url="${imageUrl}" type="image/jpeg" length="${imageSize}"/>` : ''}
       
       <content:encoded><![CDATA[${content}]]></content:encoded>
     </item>
@@ -681,10 +681,12 @@ async function main() {
           continue;
         }
 
-        if (!imageExists(filePath)) {
-          console.log(`↩️  SKIP (no image): ${path.relative(process.cwd(), filePath)}`);
-          STATS.skipped++;
-          continue;
+        // Обложка не обязательна: без неё статья всё равно публикуется (иначе
+        // отсутствие картинки валит весь фид — так он и оказался пустым).
+        const hasImage = imageExists(filePath);
+        if (!hasImage) {
+          console.warn(`⚠️  WARNING (нет обложки, публикуем без неё): ${path.relative(process.cwd(), filePath)}`);
+          STATS.noImage = (STATS.noImage || 0) + 1;
         }
 
         // ✅ Проверка ширины изображения
@@ -704,8 +706,8 @@ async function main() {
           continue;
         }
 
-        const imageUrl = getImageUrl(filePath);
-        const imageSize = getImageSize(filePath);
+        const imageUrl = hasImage ? getImageUrl(filePath) : null;
+        const imageSize = hasImage ? getImageSize(filePath) : 0;
         imageSizes.push(imageSize);
         
         // 🧹 ВАЖНО! Преобразуем *** маркеры в разделители (пустые строки)
@@ -729,11 +731,11 @@ async function main() {
     <meta charset="UTF-8">
     <title>${cleanTitle}</title>
     <meta name="description" content="${safeDesc}">
-    <meta property="og:image" content="${imageUrl}">
+    <meta property="og:image" content="${imageUrl || ''}">
 </head>
 <body>
     <h1>${cleanTitle}</h1>
-    <img src="${imageUrl}" alt="Cover" style="max-width: 100%">
+    ${imageUrl ? `<img src="${imageUrl}" alt="Cover" style="max-width: 100%">` : ''}
     <div>${htmlContent}</div>
 </body>
 </html>`;
