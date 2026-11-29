@@ -823,10 +823,18 @@ ${"=".repeat(60)}`);
         // Generate front-matter for the markdown file (compatible with RSS generation)
         const description = this.generateIntriguingDescription(article.content);
         const imageFileName = `${slug}.jpg`; // Image file without timestamp (shared)
+        // Кавычки и переводы строк внутри значений ломают YAML (и валят генератор фида):
+        // экранируем кавычки, переводы строк схлопываем в пробел.
+        const yamlValue = (value: string): string =>
+          `"${String(value ?? '')
+            .replace(/\\/g, '\\\\')
+            .replace(/"/g, '\\"')
+            .replace(/\s+/g, ' ')
+            .trim()}"`;
         const frontMatter = `---
-title: "${article.title}"
+title: ${yamlValue(article.title)}
 date: "${dateStr}"
-description: "${description}"
+description: ${yamlValue(description)}
 image: "${imageFileName}"
 category: "lifestory"
 ${version ? `version: "${version}"` : ''}

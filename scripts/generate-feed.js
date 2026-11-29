@@ -817,9 +817,13 @@ async function main() {
     console.log(`❌ Failed: ${STATS.failed}`);
     console.log('');
 
-    if (STATS.processed === 0) {
-      console.error('❌ ERROR: No articles were processed!');
+    if (STATS.processed === 0 && STATS.failed > 0) {
+      console.error(`❌ ERROR: ни одна статья не обработана, файлов с ошибками: ${STATS.failed} — подробности выше`);
       process.exit(1);
+    }
+
+    if (STATS.processed === 0) {
+      console.log('✅ Новых статей нет — фид актуален, изменения не нужны.');
     }
 
     console.log('✅ RSS feed generation completed successfully!');
