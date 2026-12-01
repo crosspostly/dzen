@@ -10,7 +10,7 @@
     <!-- ✅ ЗАДАЧА 3: Добавить atom:link в channel -->
     <atom:link href="https://dzen-livid.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Личные истории и переживания из жизни</description>
-    <lastBuildDate>Tue, 01 Dec 2026 06:25:24 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:18:30 +0300</lastBuildDate>
     <language>ru</language>
     <generator>ZenMaster RSS Generator v2.10 (Scheduled Publishing: NOW + 3h, +90min intervals)</generator>
 
@@ -19,7 +19,7 @@
       <description><![CDATA[«Вы слишком... обычная для нашего круга. Пожалуйста, не приходи на мой юбилей, не хочу лишних вопросов от гостей». Эти слова свекрови стали моим Ледяным Зеркалом. В ту секунду я увидела не свою...]]></description>
       <link>https://dzen-livid.vercel.app/articles/mne-obidno-ya-stala-pozorom-dlya-svekrovi-pered-el-20261125</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/mne-obidno-ya-stala-pozorom-dlya-svekrovi-pered-el-20261125</guid>
-      <pubDate>Tue, 01 Dec 2026 09:25:24 +0300</pubDate>
+      <pubDate>Wed, 02 Dec 2026 01:18:30 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -39,7 +39,7 @@
       <description><![CDATA[«Голодранцы приползли к нашему корыту», — фраза сватьи в дешевом полиэстеровом костюме упала в тишину банкетного зала, как грязный окурок в бокал с винтажным Cristal. Моя попытка диагностировать её...]]></description>
       <link>https://dzen-livid.vercel.app/articles/nas-nazvali-nischebrodami-na-svadbe-no-moy-podarok-20261126</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/nas-nazvali-nischebrodami-na-svadbe-no-moy-podarok-20261126</guid>
-      <pubDate>Tue, 01 Dec 2026 10:55:24 +0300</pubDate>
+      <pubDate>Wed, 02 Dec 2026 02:48:30 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -59,7 +59,7 @@
       <description><![CDATA[Вы когда-нибудь пробовали препарировать чужую жалость? Это захватывающее зрелище. Когда Марина, чьи амбиции застряли на уровне начальника отдела в райцентре, демонстративно положила на стол помятую...]]></description>
       <link>https://dzen-livid.vercel.app/articles/mne-bylo-smeshno-ya-prishla-v-starom-palto-a-oni-s-20261127</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/mne-bylo-smeshno-ya-prishla-v-starom-palto-a-oni-s-20261127</guid>
-      <pubDate>Tue, 01 Dec 2026 12:25:24 +0300</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:18:30 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -79,7 +79,7 @@
       <description><![CDATA[«Почему вы до сих пор на остановке? Разве ваш статус не предполагает... личного водителя?» Инна выплюнула это с той особой интонацией, которой женщины в ресурсном дефиците пытаются прикрыть...]]></description>
       <link>https://dzen-livid.vercel.app/articles/ya-oschutila-gordost-kogda-ona-nazvala-menya-seroy-20261128</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/ya-oschutila-gordost-kogda-ona-nazvala-menya-seroy-20261128</guid>
-      <pubDate>Tue, 01 Dec 2026 13:55:24 +0300</pubDate>
+      <pubDate>Wed, 02 Dec 2026 05:48:30 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -99,7 +99,7 @@
       <description><![CDATA[Почему мы считаем «терпение» добродетелью, когда это всего лишь форма социального паралича в терминальной стадии? Его попытка манипуляции была настолько примитивна, что вызвала у меня лишь...]]></description>
       <link>https://dzen-livid.vercel.app/articles/skvoz-yarost-ya-perestala-byt-udobnoy-dlya-vseh-i--20261129</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/skvoz-yarost-ya-perestala-byt-udobnoy-dlya-vseh-i--20261129</guid>
-      <pubDate>Tue, 01 Dec 2026 15:25:24 +0300</pubDate>
+      <pubDate>Wed, 02 Dec 2026 07:18:30 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -119,7 +119,7 @@
       <description><![CDATA[Вы когда-нибудь чувствовали, как в вашу безупречную реальность, пахнущую Chanel Le Lion и свежемолотым эфиопским зерном, вползает удушливый запах старых антресолей и дешевого стирального порошка?...]]></description>
       <link>https://dzen-livid.vercel.app/articles/ya-byla-v-yarosti-ya-vygnala-svekrov-parazita-i-pr-20261130</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/ya-byla-v-yarosti-ya-vygnala-svekrov-parazita-i-pr-20261130</guid>
-      <pubDate>Tue, 01 Dec 2026 16:55:24 +0300</pubDate>
+      <pubDate>Wed, 02 Dec 2026 08:48:30 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
