@@ -10,7 +10,7 @@
     <!-- ✅ ЗАДАЧА 3: Добавить atom:link в channel -->
     <atom:link href="https://dzen-livid.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Личные истории и переживания из жизни</description>
-    <lastBuildDate>Thu, 03 Dec 2026 03:32:40 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:47:41 +0300</lastBuildDate>
     <language>ru</language>
     <generator>ZenMaster RSS Generator v2.10 (Scheduled Publishing: NOW + 3h, +90min intervals)</generator>
 
@@ -19,7 +19,7 @@
       <description><![CDATA[Вы когда-нибудь пробовали препарировать чужую жалость? Это захватывающее зрелище. Когда Марина, чьи амбиции застряли на уровне начальника отдела в райцентре, демонстративно положила на стол помятую...]]></description>
       <link>https://dzen-livid.vercel.app/articles/mne-bylo-smeshno-ya-prishla-v-starom-palto-a-oni-s-20261127</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/mne-bylo-smeshno-ya-prishla-v-starom-palto-a-oni-s-20261127</guid>
-      <pubDate>Thu, 03 Dec 2026 06:32:40 +0300</pubDate>
+      <pubDate>Thu, 03 Dec 2026 12:47:41 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -39,7 +39,7 @@
       <description><![CDATA[«Почему вы до сих пор на остановке? Разве ваш статус не предполагает... личного водителя?» Инна выплюнула это с той особой интонацией, которой женщины в ресурсном дефиците пытаются прикрыть...]]></description>
       <link>https://dzen-livid.vercel.app/articles/ya-oschutila-gordost-kogda-ona-nazvala-menya-seroy-20261128</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/ya-oschutila-gordost-kogda-ona-nazvala-menya-seroy-20261128</guid>
-      <pubDate>Thu, 03 Dec 2026 08:02:40 +0300</pubDate>
+      <pubDate>Thu, 03 Dec 2026 14:17:41 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -59,7 +59,7 @@
       <description><![CDATA[Почему мы считаем «терпение» добродетелью, когда это всего лишь форма социального паралича в терминальной стадии? Его попытка манипуляции была настолько примитивна, что вызвала у меня лишь...]]></description>
       <link>https://dzen-livid.vercel.app/articles/skvoz-yarost-ya-perestala-byt-udobnoy-dlya-vseh-i--20261129</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/skvoz-yarost-ya-perestala-byt-udobnoy-dlya-vseh-i--20261129</guid>
-      <pubDate>Thu, 03 Dec 2026 09:32:40 +0300</pubDate>
+      <pubDate>Thu, 03 Dec 2026 15:47:41 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -79,7 +79,7 @@
       <description><![CDATA[Вы когда-нибудь чувствовали, как в вашу безупречную реальность, пахнущую Chanel Le Lion и свежемолотым эфиопским зерном, вползает удушливый запах старых антресолей и дешевого стирального порошка?...]]></description>
       <link>https://dzen-livid.vercel.app/articles/ya-byla-v-yarosti-ya-vygnala-svekrov-parazita-i-pr-20261130</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/ya-byla-v-yarosti-ya-vygnala-svekrov-parazita-i-pr-20261130</guid>
-      <pubDate>Thu, 03 Dec 2026 11:02:40 +0300</pubDate>
+      <pubDate>Thu, 03 Dec 2026 17:17:41 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -99,7 +99,7 @@
       <description><![CDATA[Вы когда-нибудь чувствовали запах разлагающегося брака под фальшивым ароматом воскресных блинчиков? Его попытка манипуляции была настолько примитивна, что вызвала у меня лишь диагностический...]]></description>
       <link>https://dzen-livid.vercel.app/articles/uzhas-skoval-menya-kogda-ya-ponyala-chto-muzh-para-20261203</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/uzhas-skoval-menya-kogda-ya-ponyala-chto-muzh-para-20261203</guid>
-      <pubDate>Thu, 03 Dec 2026 12:32:40 +0300</pubDate>
+      <pubDate>Thu, 03 Dec 2026 18:47:41 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
