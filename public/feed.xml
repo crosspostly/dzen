@@ -10,7 +10,7 @@
     <!-- ✅ ЗАДАЧА 3: Добавить atom:link в channel -->
     <atom:link href="https://dzen-livid.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Личные истории и переживания из жизни</description>
-    <lastBuildDate>Sun, 06 Dec 2026 13:00:45 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:47:21 +0300</lastBuildDate>
     <language>ru</language>
     <generator>ZenMaster RSS Generator v2.10 (Scheduled Publishing: NOW + 3h, +90min intervals)</generator>
 
@@ -19,7 +19,7 @@
       <description><![CDATA[Вы когда-нибудь чувствовали, как в вашу безупречную реальность, пахнущую Chanel Le Lion и свежемолотым эфиопским зерном, вползает удушливый запах старых антресолей и дешевого стирального порошка?...]]></description>
       <link>https://dzen-livid.vercel.app/articles/ya-byla-v-yarosti-ya-vygnala-svekrov-parazita-i-pr-20261130</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/ya-byla-v-yarosti-ya-vygnala-svekrov-parazita-i-pr-20261130</guid>
-      <pubDate>Sun, 06 Dec 2026 16:00:45 +0300</pubDate>
+      <pubDate>Sun, 06 Dec 2026 19:47:21 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -39,7 +39,7 @@
       <description><![CDATA[Вы когда-нибудь чувствовали запах разлагающегося брака под фальшивым ароматом воскресных блинчиков? Его попытка манипуляции была настолько примитивна, что вызвала у меня лишь диагностический...]]></description>
       <link>https://dzen-livid.vercel.app/articles/uzhas-skoval-menya-kogda-ya-ponyala-chto-muzh-para-20261203</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/uzhas-skoval-menya-kogda-ya-ponyala-chto-muzh-para-20261203</guid>
-      <pubDate>Sun, 06 Dec 2026 17:30:45 +0300</pubDate>
+      <pubDate>Sun, 06 Dec 2026 21:17:21 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -59,7 +59,7 @@
       <description><![CDATA[Позолоченные лебеди на свадебном торте выглядели как памятник безвкусице, но Людмила считала иначе. «Нищеброды», — прошипела она, обводя взглядом мою сторону стола. Её попытка социальной кастрации...]]></description>
       <link>https://dzen-livid.vercel.app/articles/nam-bylo-obidno-slyshat-nischebrody-no-moy-podarok-20261206</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/nam-bylo-obidno-slyshat-nischebrody-no-moy-podarok-20261206</guid>
-      <pubDate>Sun, 06 Dec 2026 19:00:45 +0300</pubDate>
+      <pubDate>Sun, 06 Dec 2026 22:47:21 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
