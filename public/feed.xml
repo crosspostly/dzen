@@ -10,7 +10,7 @@
     <!-- ✅ ЗАДАЧА 3: Добавить atom:link в channel -->
     <atom:link href="https://dzen-livid.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Личные истории и переживания из жизни</description>
-    <lastBuildDate>Fri, 11 Dec 2026 20:35:00 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:07:37 +0300</lastBuildDate>
     <language>ru</language>
     <generator>ZenMaster RSS Generator v2.10 (Scheduled Publishing: NOW + 3h, +90min intervals)</generator>
 
@@ -19,7 +19,7 @@
       <description><![CDATA[Позолоченные лебеди на свадебном торте выглядели как памятник безвкусице, но Людмила считала иначе. «Нищеброды», — прошипела она, обводя взглядом мою сторону стола. Её попытка социальной кастрации...]]></description>
       <link>https://dzen-livid.vercel.app/articles/nam-bylo-obidno-slyshat-nischebrody-no-moy-podarok-20261206</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/nam-bylo-obidno-slyshat-nischebrody-no-moy-podarok-20261206</guid>
-      <pubDate>Fri, 11 Dec 2026 23:35:00 +0300</pubDate>
+      <pubDate>Sat, 12 Dec 2026 04:07:37 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -39,7 +39,7 @@
       <description><![CDATA[Свекровь думала, что я глупая овечка. Но я оказалась волком.. Почему это случилось? Я до сих пор не могу понять, как так вышло... Почему это случилось? Конфликт #1. Я помню этот момент так,...]]></description>
       <link>https://dzen-livid.vercel.app/articles/svekrov-dumala-chto-ya-glupaya-ovechka-no-ya-okaza-20261207</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/svekrov-dumala-chto-ya-glupaya-ovechka-no-ya-okaza-20261207</guid>
-      <pubDate>Sat, 12 Dec 2026 01:05:00 +0300</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:37:37 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -59,7 +59,7 @@
       <description><![CDATA[Наблюдать за тем, как «любящие наследники» превращаются в гиен, едва учуяв запах финансовой смерти, — это чистый диагностический восторг. Когда отец объявил о потере всех активов за неделю до...]]></description>
       <link>https://dzen-livid.vercel.app/articles/shok-ya-pritvorilsya-nischim-v-novyy-god-i-lish-od-20261208</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/shok-ya-pritvorilsya-nischim-v-novyy-god-i-lish-od-20261208</guid>
-      <pubDate>Sat, 12 Dec 2026 02:35:00 +0300</pubDate>
+      <pubDate>Sat, 12 Dec 2026 07:07:37 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -79,7 +79,7 @@
       <description><![CDATA[Почему мужчины в сорок лет решают, что «свежее мясо» — это лучший аксессуар к их стремительно увядающему эго? Мой муж явился на юбилей своей матери с двадцатилетней копией из масс-маркета, ожидая...]]></description>
       <link>https://dzen-livid.vercel.app/articles/ya-byla-v-yarosti-muzh-privel-na-yubiley-materi-yu-20261209</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/ya-byla-v-yarosti-muzh-privel-na-yubiley-materi-yu-20261209</guid>
-      <pubDate>Sat, 12 Dec 2026 04:05:00 +0300</pubDate>
+      <pubDate>Sat, 12 Dec 2026 08:37:37 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -99,7 +99,7 @@
       <description><![CDATA[Его попытка манипуляции была настолько примитивна, что вызвала у меня лишь диагностический интерес. Вы когда-нибудь видели, как мужчина пытается выглядеть величественно, выставляя за дверь мать...]]></description>
       <link>https://dzen-livid.vercel.app/articles/mne-smeshno-muzh-vygnal-menya-s-detmi-a-mama-lish--20261210</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/mne-smeshno-muzh-vygnal-menya-s-detmi-a-mama-lish--20261210</guid>
-      <pubDate>Sat, 12 Dec 2026 05:35:00 +0300</pubDate>
+      <pubDate>Sat, 12 Dec 2026 10:07:37 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -119,7 +119,7 @@
       <description><![CDATA[Запах дешевого хлора и затхлость просроченного кефира — идеальный фон для социальной драмы в три акта. Старуха у кассы дрожащими пальцами пересчитывала медь, не в силах оплатить свой нищенский...]]></description>
       <link>https://dzen-livid.vercel.app/articles/stydno-my-zhdali-geroya-dlya-starushki-u-kassy-no--20261211</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/stydno-my-zhdali-geroya-dlya-starushki-u-kassy-no--20261211</guid>
-      <pubDate>Sat, 12 Dec 2026 07:05:00 +0300</pubDate>
+      <pubDate>Sat, 12 Dec 2026 11:37:37 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
