@@ -10,7 +10,7 @@
     <!-- ✅ ЗАДАЧА 3: Добавить atom:link в channel -->
     <atom:link href="https://dzen-livid.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Личные истории и переживания из жизни</description>
-    <lastBuildDate>Wed, 16 Dec 2026 09:05:39 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:11:27 +0300</lastBuildDate>
     <language>ru</language>
     <generator>ZenMaster RSS Generator v2.10 (Scheduled Publishing: NOW + 3h, +90min intervals)</generator>
 
@@ -19,7 +19,7 @@
       <description><![CDATA[Его попытка манипуляции была настолько примитивна, что вызвала у меня лишь диагностический интерес. Вы когда-нибудь видели, как мужчина пытается выглядеть величественно, выставляя за дверь мать...]]></description>
       <link>https://dzen-livid.vercel.app/articles/mne-smeshno-muzh-vygnal-menya-s-detmi-a-mama-lish--20261210</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/mne-smeshno-muzh-vygnal-menya-s-detmi-a-mama-lish--20261210</guid>
-      <pubDate>Wed, 16 Dec 2026 12:05:39 +0300</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:11:27 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -39,7 +39,7 @@
       <description><![CDATA[Запах дешевого хлора и затхлость просроченного кефира — идеальный фон для социальной драмы в три акта. Старуха у кассы дрожащими пальцами пересчитывала медь, не в силах оплатить свой нищенский...]]></description>
       <link>https://dzen-livid.vercel.app/articles/stydno-my-zhdali-geroya-dlya-starushki-u-kassy-no--20261211</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/stydno-my-zhdali-geroya-dlya-starushki-u-kassy-no--20261211</guid>
-      <pubDate>Wed, 16 Dec 2026 13:35:39 +0300</pubDate>
+      <pubDate>Wed, 16 Dec 2026 19:41:27 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -59,7 +59,7 @@
       <description><![CDATA[Его уход к двадцатилетней «ресурсной» нимфе был настолько примитивен, что вызвал у меня лишь легкий диагностический интерес. Оставлять женщину с тремя детьми и стопкой долговых расписок — это...]]></description>
       <link>https://dzen-livid.vercel.app/articles/v-slezah-ya-ostalas-s-3-detmi-i-dolgami-no-uhod-mu-20261212</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/v-slezah-ya-ostalas-s-3-detmi-i-dolgami-no-uhod-mu-20261212</guid>
-      <pubDate>Wed, 16 Dec 2026 15:05:39 +0300</pubDate>
+      <pubDate>Wed, 16 Dec 2026 21:11:27 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -79,7 +79,7 @@
       <description><![CDATA[Его попытка вызвать жалость была настолько анатомически предсказуема, что я едва удержалась от того, чтобы не выписать ему рецепт на антидепрессанты прямо на капоте своего Porsche. Метод «Ледяного...]]></description>
       <link>https://dzen-livid.vercel.app/articles/ya-ispytala-zhutkoe-omerzenie-kogda-petka-reshil-p-20261213</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/ya-ispytala-zhutkoe-omerzenie-kogda-petka-reshil-p-20261213</guid>
-      <pubDate>Wed, 16 Dec 2026 16:35:39 +0300</pubDate>
+      <pubDate>Wed, 16 Dec 2026 22:41:27 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -99,7 +99,7 @@
       <description><![CDATA[Его исчезновение за час до регистрации под аккомпанемент рыдающей родни было клинически безупречным. Пока тётки заливали фатин слезами, я рассматривала своё отражение в зеркале, используя метод...]]></description>
       <link>https://dzen-livid.vercel.app/articles/ya-rydala-ot-pozora-kogda-zhenih-sbezhal-pered-zag-20261214</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/ya-rydala-ot-pozora-kogda-zhenih-sbezhal-pered-zag-20261214</guid>
-      <pubDate>Wed, 16 Dec 2026 18:05:39 +0300</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:11:27 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -115,11 +115,31 @@
     </item>
 
     <item>
+      <title>Этого не ожидал никто!</title>
+      <description><![CDATA[Этого не ожидал никто!. Почему это случилось? Я до сих пор не могу понять, как так вышло... Почему это случилось? Конфликт #1. Я помню этот момент так, будто он был вчера. Эмоция #1. Это...]]></description>
+      <link>https://dzen-livid.vercel.app/articles/etogo-ne-ozhidal-nikto-20261216</link>
+      <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/etogo-ne-ozhidal-nikto-20261216</guid>
+      <pubDate>Thu, 17 Dec 2026 01:41:27 +0300</pubDate>
+      <media:rating scheme="urn:simple">nonadult</media:rating>
+      
+      <!-- ✅ v2.10: Категории для валидации -->
+      <category>native</category>
+      <category>format-article</category>
+      <category>index</category>
+      <category>comment-all</category>
+      
+      <!-- ✅ ИЗОБРАЖЕНИЯ: если обложки нет — enclosure не ставим (иначе битый URL) -->
+      
+      
+      <content:encoded><![CDATA[<p>Этого не ожидал никто!</p><p>Почему это случилось? Я до сих пор не могу понять, как так вышло...</p><p><b>Конфликт #1.</b> Я помню этот момент так, будто он был вчера.<b>Эмоция #1.</b> Это чувство не покидало меня долгое время.<b>Поворот #1.</b> В тот день всё изменилось.<b>Нерешённый вопрос #1...</b></p><p>Почему это случилось?</p><p><b>Конфликт #2.</b> Я помню этот момент так, будто он был вчера.<b>Эмоция #2.</b> Это чувство не покидало меня долгое время.<b>Поворот #2.</b> В тот день всё изменилось.<b>Нерешённый вопрос #2...</b></p><p>Почему это случилось?</p><p><b>Конфликт #3.</b> Я помню этот момент так, будто он был вчера.<b>Эмоция #3.</b> Это чувство не покидало меня долгое время.<b>Поворот #3.</b> В тот день всё изменилось.<b>Нерешённый вопрос #3...</b></p><p>Этого не ожидал никто!</p><p>Прошло время. Многое изменилось. Я стала другой.</p><p>А вы смогли бы так поступить?</p><p>---</p><p><b>Читайте также на моем канале:</b></p><p>🔹 <a href="https://dzen.ru/profile/editor/new/publications">Мне было безумно обидно, но я молчала, пока сосед не увидел мою новую машину и замолчал</a></p><p>🔹 <a href="https://dzen.ru/profile/editor/new/publications">Смешно, что я слушала его гадости про детей, пока за дверью уже стоял мой новый муж</a></p>]]></content:encoded>
+    </item>
+
+    <item>
       <title>Я испытала стыд: он 27 лет не замечал измен, а теперь выставил это напоказ</title>
       <description><![CDATA[Почему публичная исповедь рогоносца пахнет нафталином и дефицитом ресурса? Столкновение с текстом мужчины, который целых двадцать семь лет «не замечал» реальности, вызвало у меня не сочувствие, а...]]></description>
       <link>https://dzen-livid.vercel.app/articles/ya-ispytala-styd-on-27-let-ne-zamechal-izmen-a-tep-20261216</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/ya-ispytala-styd-on-27-let-ne-zamechal-izmen-a-tep-20261216</guid>
-      <pubDate>Wed, 16 Dec 2026 19:35:39 +0300</pubDate>
+      <pubDate>Thu, 17 Dec 2026 03:11:27 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
