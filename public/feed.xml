@@ -10,7 +10,7 @@
     <!-- ✅ ЗАДАЧА 3: Добавить atom:link в channel -->
     <atom:link href="https://dzen-livid.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Личные истории и переживания из жизни</description>
-    <lastBuildDate>Sat, 02 Jan 2027 11:11:29 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:01:50 +0300</lastBuildDate>
     <language>ru</language>
     <generator>ZenMaster RSS Generator v2.10 (Scheduled Publishing: NOW + 3h, +90min intervals)</generator>
 
@@ -19,7 +19,7 @@
       <description><![CDATA[Он смотрел на меня с той смесью жалости и брезгливости, которую обычно приберегают для прошлогодних моделей смартфонов. «Ты слишком простая», — бросил он, поправляя воротник, будто мои трое детей и...]]></description>
       <link>https://dzen-livid.vercel.app/articles/s-obidoy-ya-prinyala-razvod-a-uvidev-menya-v-novos-20261227</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/s-obidoy-ya-prinyala-razvod-a-uvidev-menya-v-novos-20261227</guid>
-      <pubDate>Sat, 02 Jan 2027 14:11:29 +0300</pubDate>
+      <pubDate>Sat, 02 Jan 2027 18:01:50 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -39,7 +39,7 @@
       <description><![CDATA[Его попытка манипуляции была настолько примитивна, что вызвала у меня лишь диагностический интерес. Ресурсный дефицит в терминальной стадии — это всегда скучно. Я наблюдала за ним, медленно...]]></description>
       <link>https://dzen-livid.vercel.app/articles/mne-stalo-gorko-ya-uvidela-mat-kotoruyu-deti-spisa-20261228</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/mne-stalo-gorko-ya-uvidela-mat-kotoruyu-deti-spisa-20261228</guid>
-      <pubDate>Sat, 02 Jan 2027 15:41:29 +0300</pubDate>
+      <pubDate>Sat, 02 Jan 2027 19:31:50 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -59,7 +59,7 @@
       <description><![CDATA[Вы когда-нибудь улыбались мужчине, зная, что его мир уже продан вами на аукционе? Его попытка манипуляции была настолько примитивна, что вызвала у меня лишь диагностический интерес. Ресурсный...]]></description>
       <link>https://dzen-livid.vercel.app/articles/ya-byla-udobnoy-materyu-troih-poka-vtayne-prodaval-20261229</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/ya-byla-udobnoy-materyu-troih-poka-vtayne-prodaval-20261229</guid>
-      <pubDate>Sat, 02 Jan 2027 17:11:29 +0300</pubDate>
+      <pubDate>Sat, 02 Jan 2027 21:01:50 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -79,7 +79,7 @@
       <description><![CDATA[Его попытка манипуляции была настолько примитивна, что вызвала у меня лишь диагностический интерес. Когда он, запинаясь о собственные клише, объявил об уходе к «той, что умеет вдохновлять», я не...]]></description>
       <link>https://dzen-livid.vercel.app/articles/spokoyno-ya-ostalas-s-tremya-detmi-poka-muzh-uhodi-20261231</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/spokoyno-ya-ostalas-s-tremya-detmi-poka-muzh-uhodi-20261231</guid>
-      <pubDate>Sat, 02 Jan 2027 18:41:29 +0300</pubDate>
+      <pubDate>Sat, 02 Jan 2027 22:31:50 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -99,7 +99,7 @@
       <description><![CDATA[Вы когда-нибудь чувствовали, как в ваш стерильный, выверенный по линейке мир вползает удушливый запах дешевого маргарина и советской столовой? Его попытка манипуляции моим временем была настолько...]]></description>
       <link>https://dzen-livid.vercel.app/articles/ya-byla-v-uzhase-ot-zaboty-svekrovi-i-v-tot-zhe-ve-20270101</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/ya-byla-v-uzhase-ot-zaboty-svekrovi-i-v-tot-zhe-ve-20270101</guid>
-      <pubDate>Sat, 02 Jan 2027 20:11:29 +0300</pubDate>
+      <pubDate>Sun, 03 Jan 2027 00:01:50 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
@@ -119,7 +119,7 @@
       <description><![CDATA[Его попытка манипуляции была настолько примитивна, что вызвала у меня лишь диагностический интерес. Когда дверь за ним закрылась, я не почувствовала боли — лишь острое, почти физическое желание...]]></description>
       <link>https://dzen-livid.vercel.app/articles/ya-boyalas-nischety-posle-ego-uhoda-no-bez-kormilt-20270102</link>
       <guid isPermaLink="true">https://dzen-livid.vercel.app/articles/ya-boyalas-nischety-posle-ego-uhoda-no-bez-kormilt-20270102</guid>
-      <pubDate>Sat, 02 Jan 2027 21:41:29 +0300</pubDate>
+      <pubDate>Sun, 03 Jan 2027 01:31:50 +0300</pubDate>
       <media:rating scheme="urn:simple">nonadult</media:rating>
       
       <!-- ✅ v2.10: Категории для валидации -->
